@@ -39,7 +39,7 @@ export default function Header({ onSearch }) {
           <a href="/" className="header__logo" id="logo-link">
             <span className="header__logo-icon">⚡</span>
             <span className="header__logo-text">
-              Zepto<span className="header__logo-accent">Jenkins </span>
+              Zepto<span className="header__logo-accent">MyJenkins </span>
             </span>
           </a>
 
